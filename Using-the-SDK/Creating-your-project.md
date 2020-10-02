@@ -44,10 +44,13 @@ See [here](/Overview#configuring-visual-studio) for details on configuring NuGet
 # Creating Your Project
 
 1) Launch Visual Studio 2019
-2) Click "Create new project"
- ![VS2017_Create_New_Project.PNG](/.attachments/VS2017_Create_New_Project-f151d280-ecd7-45be-bde0-6ac5f23340e8.PNG)
+2) Click "Create new project" 
+
+ ![VS2017_Create_New_Project.PNG](.attachments/VS2017_Create_New_Project-f151d280-ecd7-45be-bde0-6ac5f23340e8.PNG)
+
 3) Select .NET Standard on the left, and choose "Class Library (.NET Standard)." Make sure that you are using .NET Standard 2.1
- ![VS2017_New_DotNetStandard_20_Project.PNG](/.attachments/VS2017_New_DotNetStandard_20_Project-33e8f885-59cc-436b-bb41-ec56b872d42d.PNG)
+
+ ![VS2017_New_DotNetStandard_20_Project.PNG](.attachments/VS2017_New_DotNetStandard_20_Project-33e8f885-59cc-436b-bb41-ec56b872d42d.PNG)
 4) Give your project whatever name you want.
 5) Click "OK"
 
@@ -60,7 +63,7 @@ You should now have a solution with one project file.
 For versions of the SDK greater than 0.100.0, we are working on an automated template, for the time being:
 
 - Install the SDK NuGet package into your project.
-- Navigate to [this page](/Using-the-SDK/SDK-%2D-WPA) and find the version of WPA for the version of the SDK you installed.
+- Navigate to [this page](SDK-&-WPA.md) and find the version of WPA for the version of the SDK you installed.
 - Extract this version of WPA to a well known location.
 - Right click your project
 - Select the 'Debug' tab on the left.
