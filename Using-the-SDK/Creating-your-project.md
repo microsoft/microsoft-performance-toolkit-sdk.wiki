@@ -46,11 +46,11 @@ See [here](/Overview#configuring-visual-studio) for details on configuring NuGet
 1) Launch Visual Studio 2019
 2) Click "Create new project" 
 
- ![VS2017_Create_New_Project.PNG](.attachments/VS2017_Create_New_Project-f151d280-ecd7-45be-bde0-6ac5f23340e8.PNG)
+ ![VS2017_Create_New_Project.PNG](.attachments/VS2017_Create_New_Project-f151d280-ecd7-45be-bde0-6ac5f23340e8.PNG?raw=true)
 
 3) Select .NET Standard on the left, and choose "Class Library (.NET Standard)." Make sure that you are using .NET Standard 2.1
 
- ![VS2017_New_DotNetStandard_20_Project.PNG](.attachments/VS2017_New_DotNetStandard_20_Project-33e8f885-59cc-436b-bb41-ec56b872d42d.PNG)
+ ![VS2017_New_DotNetStandard_20_Project.PNG](.attachments/VS2017_New_DotNetStandard_20_Project-33e8f885-59cc-436b-bb41-ec56b872d42d.PNG?raw=true)
 4) Give your project whatever name you want.
 5) Click "OK"
 
