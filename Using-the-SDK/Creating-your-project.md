@@ -39,7 +39,7 @@ If you installed Visual Studio 2019 based on the above instructions, then you ar
 
 ## NuGet Feeds
 
-See [here](Home#configuring-visual-studio) for details on configuring NuGet in Visual Studio 2019.
+See [here](Home#configuring-nuget) for details on configuring NuGet in Visual Studio 2019.
 
 # Creating Your Project
 
