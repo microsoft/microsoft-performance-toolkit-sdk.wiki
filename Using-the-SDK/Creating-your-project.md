@@ -39,7 +39,7 @@ If you installed Visual Studio 2019 based on the above instructions, then you ar
 
 ## NuGet Feeds
 
-See [here](/Overview#configuring-visual-studio) for details on configuring NuGet in Visual Studio 2019.
+See [here](/Home#configuring-visual-studio) for details on configuring NuGet in Visual Studio 2019.
 
 # Creating Your Project
 
@@ -63,7 +63,7 @@ You should now have a solution with one project file.
 For versions of the SDK greater than 0.100.0, we are working on an automated template, for the time being:
 
 - Install the SDK NuGet package into your project.
-- Navigate to [this page](Using-the-SDK/SDK-&-WPA.md) and find the version of WPA for the version of the SDK you installed.
+- Navigate to [this page](SDK-&-WPA) and find the version of WPA for the version of the SDK you installed.
 - Extract this version of WPA to a well known location.
 - Right click your project
 - Select the 'Debug' tab on the left.
