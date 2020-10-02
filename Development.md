@@ -23,7 +23,7 @@ Reference: [SemVer 2.0.0](https://semver.org/)
 
 # Branching
 
-This repository is not tied to the windows release. Thus, we will use the basic github model of main with topic branches. Each release will snap a release branch for servicing. This branch will be 'release/vMajor.Minor.X'. This allows us to perform servicing on stable feature work while allowing the patch to change. See the [Versioning](/Development#Versioning) section for details on semantic versioning.
+This repository is not tied to the windows release. Thus, we will use the basic github model of main with topic branches. Each release will snap a release branch for servicing. This branch will be 'release/vMajor.Minor.X'. This allows us to perform servicing on stable feature work while allowing the patch to change. See the [Versioning](Development#Versioning) section for details on semantic versioning.
 
 # Building
 
