@@ -6,7 +6,7 @@ Plugins created by the platform can be used for programmatic access or tooling s
 # Requirements
 The following are required in order to develop your AddIn:
 * Nuget
-* .NET Standard v2.1
+* .NET Standard v2.0
 * Text editor (for editing your source)
 
 # Samples
