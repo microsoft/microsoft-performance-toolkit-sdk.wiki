@@ -27,7 +27,7 @@ Install the version you desire. We recommend _Enterprise 2019_
 4) Click Install
 5) You may have to restart your computer when installation finishes.
 
-## .NET Standard 2.1
+## .NET Standard 2.0
 
 If you installed Visual Studio 2019 based on the above instructions, then you are good to go. Otherwise,
 
