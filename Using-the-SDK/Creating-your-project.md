@@ -13,7 +13,7 @@ For simplicity, this section will assume you are using Visual Studio 2019. The i
 # Requirements
 
 1) Visual Studio 2019
-2) .NET Standard 2.1
+2) .NET Standard 2.0
 
 ## Visual Studio 2019
 
